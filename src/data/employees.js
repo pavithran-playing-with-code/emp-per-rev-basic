@@ -1,0 +1,13 @@
+export const EMPLOYEES_INIT = [
+    { id: "E1", code: "DZIND106", name: "Prasanth M", role: "Medical Coder", ctc: 1977, allocations: [{ clientId: "CL001", deptId: "D1", clientName: "HCL Healthcare", pct: 100, color: "#E8520A" }] },
+    { id: "E2", code: "DZIND132", name: "Janani R", role: "Medical Biller", ctc: 880, allocations: [{ clientId: "CL001", deptId: "D2", clientName: "HCL Healthcare", pct: 100, color: "#E8520A" }] },
+    { id: "E3", code: "DZIND116", name: "Prashant G", role: "Full Stack Dev", ctc: 1812, allocations: [{ clientId: "CL002", deptId: "D4", clientName: "Verizon Consumer Group", pct: 100, color: "#3B82F6" }] },
+    { id: "E4", code: "DZIND119", name: "Ratna G", role: "QA Engineer", ctc: 1820, allocations: [{ clientId: "CL002", deptId: "D3", clientName: "Verizon Consumer Group", pct: 100, color: "#3B82F6" }] },
+    { id: "E5", code: "DZIND136", name: "Rajasekar S", role: "Backend Dev", ctc: 1172, allocations: [{ clientId: "CL003", deptId: "D5", clientName: "City Union Bank", pct: 100, color: "#10B981" }] },
+    { id: "E6", code: "DZIND137", name: "Aniket T", role: "Frontend Dev", ctc: 1172, allocations: [{ clientId: "CL003", deptId: "D6", clientName: "City Union Bank", pct: 75, color: "#10B981" }, { clientId: "CL001", deptId: "D1", clientName: "HCL Healthcare", pct: 25, color: "#E8520A" }] },
+    { id: "E7", code: "DZIND138", name: "Sameer K", role: "Data Analyst", ctc: 1172, allocations: [{ clientId: "CL001", deptId: "D1", clientName: "HCL Healthcare", pct: 50, color: "#E8520A" }, { clientId: "CL002", deptId: "D4", clientName: "Verizon Consumer Group", pct: 25, color: "#3B82F6" }, { clientId: "CL003", deptId: "D5", clientName: "City Union Bank", pct: 25, color: "#10B981" }] },
+    { id: "E8", code: "DZIND109", name: "Rajesh T", role: "Reimbursement Coord.", ctc: 1200, allocations: [{ clientId: "CL001", deptId: "D2", clientName: "HCL Healthcare", pct: 100, color: "#E8520A" }] },
+    { id: "E9", code: "DZIND141", name: "Divya N", role: "Medical Coder", ctc: 950, allocations: [{ clientId: "CL001", deptId: "D1", clientName: "HCL Healthcare", pct: 60, color: "#E8520A" }] },
+    { id: "E10", code: "DZIND142", name: "Karan M", role: "Backend Dev", ctc: 1100, allocations: [] },
+    { id: "E11", code: "DZIND143", name: "Sneha P", role: "QA Engineer", ctc: 1050, allocations: [{ clientId: "CL002", deptId: "D3", clientName: "Verizon Consumer Group", pct: 40, color: "#3B82F6" }] },
+];
