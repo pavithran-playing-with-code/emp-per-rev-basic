@@ -1,25 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Portal from "./pages/Portal";
+import StakeholderForm from "./pages/StakeholderForm";
+import EmailTemplates from "./pages/EmailTemplates";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        {/* Main admin portal */}
+        <Route path="/" element={<Portal />} />
+
+        {/* External stakeholder review form — accessed via unique token link */}
+        <Route path="/review/:token" element={<StakeholderForm />} />
+
+        {/* Email template previewer */}
+        <Route path="/email-templates" element={<EmailTemplates />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
-
-export default App;
